@@ -4,7 +4,9 @@
 ## API
 Client request if new data available.
 
-    GET http://example.com/check-updates?canvasID=<canvas-identifier>&tileX[]=1&tileY[]=1&version[]=<tile-version>&tileX[]=1&tileY[]=2&version[]=<tile-version>
+```http
+GET http://example.com/check-updates?canvasID=<canvas-identifier>&tileX[]=1&tileY[]=1&version[]=<tile-version>&tileX[]=1&tileY[]=2&version[]=<tile-version>
+```
 
 Server response no new data.
 
