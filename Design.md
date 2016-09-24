@@ -69,4 +69,9 @@ Server response.
 ### Client
 Canvas is divided into tiles. Tiles are be dynamically added on edges as the user scrolls, allowing unlimited drawing space. Canvas tiles are unloaded once out of frame, and only loaded back when needed, to avoid OOM errors.
 
-A tile consists of three layers. Top layer contains active drawing from the user. When the tile syncs data (every second or two? multiple times per second?) the top layer is pushed to the middle layer, and the top layer is cleared. When the server reports back with the synchronized drawing, the middle layer is cleared, and the synchronized drawing replaces the bottom layer. All three layers are composited when displayed to the user.
+A tile consists of three layers. Top layer contains active drawing from the user. When the tile syncs data (every second or two? multiple times per second?) the top layer is pushed to the middle layer, and the top layer is cleared. When the server reports back with the synchronized drawing, the middle layer is cleared, and the synchronized drawing replaces the bottom layer. The bottom layer includes a tile version code, as specified by the server. All three layers are composited when displayed to the user.
+
+### Server
+Upon check for updates, each compare tile version codes to the one on the server. Any out-of-date tiles return the new image data and version code.
+
+Upon submit update, pulls the most recent tile version (for said canvas id and tile location), and composites it with the provided changes. Save the tile revision, then update the current tile revision id. If update fails (race condition: another process updated the tile while this one was processing), pull the new most recent tile version and repeat. Delete old versions of this tile from the last 30 minute time block (so one version of history is saved per 30 minutes). Send the composite image and new version code.
