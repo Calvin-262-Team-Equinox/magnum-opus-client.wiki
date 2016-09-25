@@ -5,7 +5,7 @@
 Client request if new data available.
 
 ```http
-GET http://example.com/api/v1/check-updates?canvasID=<canvas-identifier>&tileX[]=1&tileY[]=1&version[]=<tile-version>&tileX[]=1&tileY[]=2&version[]=<tile-version>
+GET http://example.com/api/v1/check-update?canvasID=<canvas-identifier>&version=<current-version>&x=0&y=0
 ```
 
 Server response no new data.
@@ -16,25 +16,13 @@ Server response no new data.
 }
 ```
 
-Server response tile(s) updates.
+Server response tile update.
 
 ```json
 {
     "status": "new data",
-    "tiles": [
-        {
-            "version": "<new-version>",
-            "x": 1,
-            "y": 1,
-            "image": "<base64-image>"
-        },
-        {
-            "version": "<new-version>",
-            "x": 1,
-            "y": 2,
-            "image": "<base64-image>"
-        }
-    ]
+    "version": "<new-version>",
+    "image": "<base64-image-rendered-composite>"
 }
 ```
 
@@ -60,6 +48,7 @@ Server response.
 
 ```json
 {
+    "status": "new data",
     "version": "<new-version>",
     "image": "<base64-image-rendered-composite>"
 }
