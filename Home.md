@@ -1,4 +1,4 @@
 Welcome to the magnum-opus-client wiki!
 * [Design](Design)
-* [Mockup](Mockup)
+* [User Interface Model](User-Interface-Model)
 * [Vision Statement](Vision-Statement)
