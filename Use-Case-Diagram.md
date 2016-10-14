@@ -1,0 +1,1 @@
+Use case diagram for Magnum Opus.
