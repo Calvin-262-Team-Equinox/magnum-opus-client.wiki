@@ -1,4 +1,4 @@
-**Magnum Opus**: Collaborative Paint App
+**Magnum Opus**: Collaborative Painting App
 
 Our vision is a collaborative painting application in which a user can paint on a canvas which can be updated in real time and accessed 
 by other "painters" who would be invited to collaborate with you on your artistic masterpiece. This app would be a great way to pass time with 
