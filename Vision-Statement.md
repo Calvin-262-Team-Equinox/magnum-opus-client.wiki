@@ -1,7 +1,5 @@
 **Magnum Opus**: Collaborative Paint App
 
-Casey Jones, Hannah Ludema, Jahn Davis, Micah Ng
-
 Our vision is a collaborative painting application in which a user can paint on a canvas which can be updated in real time and accessed 
 by other "painters" who would be invited to collaborate with you on your artistic masterpiece. This app would be a great way to pass time with 
 friends as well as allow people to express themselves creatively. This is unlike any other app on the market as the only other app that offers collaborative painting restricts users to the same wifi network to collaborate on an artwork. 
