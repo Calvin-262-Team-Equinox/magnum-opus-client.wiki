@@ -1,5 +1,3 @@
-##Supplemental Specification
-
 In addition to having a functional program that allows users to collaboratively draw pictures with other users, there are some nonfunctional requirements for our system.
 
 * App runs on android
